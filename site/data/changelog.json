@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "Atualização automática semanal",
+    "summary": "Dados e métricas recalculados a partir dos CSV mais recentes.",
+    "generatedAt": "2026-12-07T20:40:20.743249+00:00"
+  },
+  {
     "date": "2026-11-30",
     "title": "Atualização automática semanal",
     "summary": "Dados e métricas recalculados a partir dos CSV mais recentes.",
@@ -88,11 +94,5 @@
     "title": "Atualização automática semanal",
     "summary": "Dados e métricas recalculados a partir dos CSV mais recentes.",
     "generatedAt": "2026-08-24T08:01:36.887213+00:00"
-  },
-  {
-    "date": "2026-08-17",
-    "title": "Atualização automática semanal",
-    "summary": "Dados e métricas recalculados a partir dos CSV mais recentes.",
-    "generatedAt": "2026-08-17T07:56:43.525345+00:00"
   }
 ]
